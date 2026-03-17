@@ -1,0 +1,77 @@
+{
+  "run_id": "3691cfe3-f0d4-47a5-9382-36caffbc8264",
+  "test_id": "test_f6498617",
+  "title": "Search for 5g mobile under 8000 on Amazon",
+  "url": "https://www.amazon.in/",
+  "status": "passed",
+  "steps_total": 5,
+  "steps_passed": 5,
+  "steps_failed": 0,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "Amazon homepage",
+      "value": "https://www.amazon.in",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 3344,
+      "locator_used": "https://www.amazon.in",
+      "strategy_used": "url",
+      "healed": false
+    },
+    {
+      "step_id": "step_2",
+      "action": "type",
+      "target": "search field",
+      "value": "5g mobile under 8000",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 4421,
+      "locator_used": "input[id*=\"search\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_3",
+      "action": "click",
+      "target": "search button",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1547,
+      "locator_used": "input[type=\"submit\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_4",
+      "action": "assert",
+      "target": "search results page",
+      "value": "loaded",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2827,
+      "locator_used": "placeholder=\"search\"",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "product list",
+      "value": "at least one product",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1015,
+      "locator_used": "[name*=\"product\"]",
+      "strategy_used": "smart",
+      "healed": false
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-17T10:58:17.896880",
+  "finished_at": "2026-03-17T10:58:42.194511",
+  "duration_ms": 13154
+}

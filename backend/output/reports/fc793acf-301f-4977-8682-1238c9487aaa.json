@@ -1,0 +1,89 @@
+{
+  "run_id": "fc793acf-301f-4977-8682-1238c9487aaa",
+  "test_id": "test_096f3bcb",
+  "title": "Login to Dashboard Test Case",
+  "url": "https://app.crudexpert.com/login",
+  "status": "passed",
+  "steps_total": 6,
+  "steps_passed": 6,
+  "steps_failed": 0,
+  "locators_healed": 1,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login page",
+      "value": "https://app.crudexpert.com/login",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1390,
+      "locator_used": "https://app.crudexpert.com/login",
+      "strategy_used": "url",
+      "healed": false
+    },
+    {
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala@dragonflytest.com",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 3547,
+      "locator_used": "input[type=\"email\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Testing@12345",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2062,
+      "locator_used": "input[type=\"password\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_4",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 702,
+      "locator_used": "button[type=\"submit\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_5",
+      "action": "click",
+      "target": "continue button",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 27453,
+      "locator_used": "button[type=\"submit\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_6",
+      "action": "assert",
+      "target": "dashboard page",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1686,
+      "locator_used": "css=#root",
+      "strategy_used": "smart",
+      "healed": true
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-17T10:01:27.558729",
+  "finished_at": "2026-03-17T10:02:15.284475",
+  "duration_ms": 36840
+}

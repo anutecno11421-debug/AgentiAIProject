@@ -1,0 +1,53 @@
+{
+  "test_id": "test_468faad9",
+  "title": "Search 5G Mobile Under 8000",
+  "url": "https://www.amazon.in/",
+  "prompt": "search 5g mobile under 8000",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-17T10:39:32.822106",
+  "total_steps": 4,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "Amazon homepage",
+      "value": "https://www.amazon.in/",
+      "gherkin": "Given I am on the Amazon homepage",
+      "locator_element": "amazon_homepage"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "search input field",
+      "value": "5g mobile under 8000",
+      "gherkin": "When I enter '5g mobile under 8000' in the search field",
+      "locator_element": "search_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "click",
+      "target": "search button",
+      "value": "",
+      "gherkin": "And I click on the search button",
+      "locator_element": "search_button"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "assert",
+      "target": "search result page",
+      "value": "5g mobile under 8000",
+      "gherkin": "Then I should see the search result page with '5g mobile under 8000'",
+      "locator_element": "search_result_page"
+    }
+  ],
+  "clarifications": [
+    "What is the expected result after searching for 5G mobile under 8000?",
+    "Should the test verify the price of the mobiles or just the search result count?",
+    "Are there any specific brands or models to be considered?"
+  ]
+}

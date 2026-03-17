@@ -1,0 +1,62 @@
+{
+  "test_id": "test_948404e2",
+  "title": "Navigate to URL and Search for Oops Concepts in Videos",
+  "url": "https://rameshsoft.com",
+  "prompt": "navigate to the url and click on the videos,in the search enter the oops concepts",
+  "test_type": "selenium_java",
+  "app_type": "unknown",
+  "generated": "2026-03-16T17:53:44.401661",
+  "total_steps": 5,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "https://rameshsoft.com",
+      "value": "",
+      "gherkin": "Given I am on the homepage",
+      "locator_element": "https://rameshsoft.com"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "click",
+      "target": "videos link",
+      "value": "",
+      "gherkin": "When I click on the videos link",
+      "locator_element": "videos_link"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "search input field",
+      "value": "oops concepts",
+      "gherkin": "And I enter 'oops concepts' in the search field",
+      "locator_element": "search_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "click",
+      "target": "search button",
+      "value": "",
+      "gherkin": "And I click the search button",
+      "locator_element": "search_button"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "search results",
+      "value": "oops concepts",
+      "gherkin": "Then I should see search results containing 'oops concepts'",
+      "locator_element": "search_results"
+    }
+  ],
+  "clarifications": [
+    "What is the expected outcome after searching for 'oops concepts'?",
+    "Are there any specific video results that should be verified?",
+    "Is the 'videos' section a direct link on the homepage or is it nested under another menu?"
+  ]
+}

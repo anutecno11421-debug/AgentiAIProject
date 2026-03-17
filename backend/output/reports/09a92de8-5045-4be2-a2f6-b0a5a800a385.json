@@ -1,0 +1,54 @@
+{
+  "run_id": "09a92de8-5045-4be2-a2f6-b0a5a800a385",
+  "test_id": "test_60354cdc",
+  "title": "Tutorialspoint Selenium Page Test",
+  "url": "https://www.tutorialspoint.com/selenium/index.htm",
+  "status": "failed",
+  "steps_total": 3,
+  "steps_passed": 2,
+  "steps_failed": 1,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "Tutorialspoint homepage",
+      "value": "https://www.tutorialspoint.com/selenium/index.htm",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1764,
+      "locator_used": "https://www.tutorialspoint.com/selenium/index.htm",
+      "strategy_used": "url",
+      "healed": false
+    },
+    {
+      "step_id": "step_2",
+      "action": "click",
+      "target": "Selenium-Installation link",
+      "value": "",
+      "status": "failed",
+      "error": "Element not found: 'Selenium-Installation link' \u2014 all healing attempts failed",
+      "screenshot": "output/screenshots/test_60354cdc_step_2_fail.png",
+      "duration_ms": 20719,
+      "locator_used": null,
+      "strategy_used": null,
+      "healed": false
+    },
+    {
+      "step_id": "step_3",
+      "action": "click",
+      "target": "Quiz button",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2547,
+      "locator_used": "button[type=\"submit\"]",
+      "strategy_used": "smart",
+      "healed": false
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-17T14:35:47.735651",
+  "finished_at": "2026-03-17T14:36:39.389529",
+  "duration_ms": 25030
+}

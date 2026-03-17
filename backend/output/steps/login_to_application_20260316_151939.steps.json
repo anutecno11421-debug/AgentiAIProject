@@ -1,0 +1,62 @@
+{
+  "test_id": "test_04e9b933",
+  "title": "Login to Application",
+  "url": "https://qa.trustonic-alps.com/login",
+  "prompt": "navigate to the url login to the application\nuser name:anitha.amala\npassword:Trustonic@$20\ndomain:qa_automation",
+  "test_type": "playwright_ts",
+  "app_type": "unknown",
+  "generated": "2026-03-16T15:19:39.858579",
+  "total_steps": 5,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login page",
+      "value": "https://qa.trustonic-alps.com/login",
+      "gherkin": "",
+      "locator_element": "login_page"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala",
+      "gherkin": "",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Trustonic@$20",
+      "gherkin": "",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "type",
+      "target": "domain input field",
+      "value": "qa_automation",
+      "gherkin": "",
+      "locator_element": "domain_input_field"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "gherkin": "",
+      "locator_element": "login_button"
+    }
+  ],
+  "clarifications": [
+    "What is the expected outcome after successful login?",
+    "Are there any specific error messages to verify for incorrect credentials?",
+    "Is the application using a specific type of authentication (e.g. OAuth, Basic Auth)?"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "run_id": "32aa0438-f07a-451e-9f25-f4fa721b935a",
+  "test_id": "test_948404e2",
+  "title": "Navigate to URL and Search for Oops Concepts in Videos",
+  "url": "https://rameshsoft.com",
+  "status": "failed",
+  "steps_total": 5,
+  "steps_passed": 2,
+  "steps_failed": 3,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "https://rameshsoft.com",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1968,
+      "locator_used": "https://rameshsoft.com",
+      "strategy_used": "url"
+    },
+    {
+      "step_id": "step_2",
+      "action": "click",
+      "target": "videos link",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 952,
+      "locator_used": "role=link[videos]",
+      "strategy_used": "smart"
+    },
+    {
+      "step_id": "step_3",
+      "action": "type",
+      "target": "search input field",
+      "value": "oops concepts",
+      "status": "failed",
+      "error": "Element not found: 'search input field'",
+      "screenshot": "output/screenshots/test_948404e2_step_3_fail.png",
+      "duration_ms": 672,
+      "locator_used": null,
+      "strategy_used": null
+    },
+    {
+      "step_id": "step_4",
+      "action": "click",
+      "target": "search button",
+      "value": "",
+      "status": "failed",
+      "error": "Element not found: 'search button'",
+      "screenshot": "output/screenshots/test_948404e2_step_4_fail.png",
+      "duration_ms": 750,
+      "locator_used": null,
+      "strategy_used": null
+    },
+    {
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "search results",
+      "value": "oops concepts",
+      "status": "failed",
+      "error": "Element not found: 'search results'",
+      "screenshot": "output/screenshots/test_948404e2_step_5_fail.png",
+      "duration_ms": 1140,
+      "locator_used": null,
+      "strategy_used": null
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-16T17:53:47.568935",
+  "finished_at": "2026-03-16T17:54:16.180052",
+  "duration_ms": 5482
+}

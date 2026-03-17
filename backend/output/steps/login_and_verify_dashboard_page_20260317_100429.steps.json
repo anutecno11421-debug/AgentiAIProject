@@ -1,0 +1,80 @@
+{
+  "test_id": "test_f7965fe0",
+  "title": "Login and Verify Dashboard Page",
+  "url": "https://app.crudexpert.com/login",
+  "prompt": "- Navigate to login page\n- Enter username: 'username'\n- Enter password: 'password'\n- Click login button\n -switch toAlready logged in\n-click on continue\n- Verify dashboard page is displayed\n\nusername:anitha.amala@dragonflytest.com\npassword:Testing@12345",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-17T10:04:29.483024",
+  "total_steps": 7,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login page",
+      "value": "https://app.crudexpert.com/login",
+      "gherkin": "Given I am on the login page",
+      "locator_element": "login_page"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala@dragonflytest.com",
+      "gherkin": "When I enter 'anitha.amala@dragonflytest.com' into the username field",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Testing@12345",
+      "gherkin": "And I enter 'Testing@12345' into the password field",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "gherkin": "And I click the login button",
+      "locator_element": "login_button"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "click",
+      "target": "Already logged in option",
+      "value": "",
+      "gherkin": "And I switch to 'Already logged in'",
+      "locator_element": "already_logged_in_option"
+    },
+    {
+      "step_number": 6,
+      "step_id": "step_6",
+      "action": "click",
+      "target": "Continue button",
+      "value": "",
+      "gherkin": "And I click the 'Continue' button",
+      "locator_element": "continue_button"
+    },
+    {
+      "step_number": 7,
+      "step_id": "step_7",
+      "action": "assert",
+      "target": "dashboard page",
+      "value": "",
+      "gherkin": "Then the dashboard page should be displayed",
+      "locator_element": "dashboard_page"
+    }
+  ],
+  "clarifications": [
+    "What is the exact text or attribute of the login button?",
+    "What is the exact text or attribute of the 'Continue' button after switching to 'Already logged in'?",
+    "What are the unique identifiers or attributes of the dashboard page to verify its display?"
+  ]
+}

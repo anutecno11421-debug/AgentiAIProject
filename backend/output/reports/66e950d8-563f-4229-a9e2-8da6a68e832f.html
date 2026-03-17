@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amazon Search and Filter Test — Test Report</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0a0a12; color: #e0e0f0;
+         font-family: 'JetBrains Mono', monospace; padding: 32px 24px; }
+  code { font-family: inherit; }
+  .card { background: rgba(255,255,255,0.03); border: 1px solid #2a2a3a;
+           border-radius: 12px; padding: 20px 24px; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+  <div style="text-align:center;margin-bottom:36px;">
+    <div style="font-size:26px;font-weight:800;
+         background:linear-gradient(135deg,#00f5c4,#7c6cfc);
+         -webkit-background-clip:text;-webkit-text-fill-color:transparent;">
+      ⚗️ Agentic AI Test Report
+    </div>
+    <div style="color:#666;font-size:12px;margin-top:6px;">Run ID: 66e950d8-563f-4229-a9e2-8da6a68e832f</div>
+  </div>
+
+  <!-- Summary Card -->
+  <div class="card">
+    <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+      <div>
+        <div style="font-size:22px;font-weight:800;color:#ef4444;">
+          ❌ FAILED
+        </div>
+        <div style="color:#888;font-size:12px;margin-top:4px;">Amazon Search and Filter Test</div>
+      </div>
+      <div style="margin-left:auto;display:flex;gap:24px;text-align:center;">
+        <div><div style="font-size:20px;font-weight:700;color:#22c55e;">7</div>
+             <div style="font-size:11px;color:#666;">Passed</div></div>
+        <div><div style="font-size:20px;font-weight:700;color:#ef4444;">5</div>
+             <div style="font-size:11px;color:#666;">Failed</div></div>
+        <div><div style="font-size:20px;font-weight:700;color:#f59e0b;">0</div>
+             <div style="font-size:11px;color:#666;">Healed</div></div>
+        <div><div style="font-size:20px;font-weight:700;color:#7c6cfc;">24088ms</div>
+             <div style="font-size:11px;color:#666;">Duration</div></div>
+      </div>
+    </div>
+
+    <!-- Progress bar -->
+    <div style="background:#1a1a2e;border-radius:4px;height:6px;margin-top:16px;">
+      <div style="background:#22c55e;width:58%;height:100%;border-radius:4px;"></div>
+    </div>
+    <div style="font-size:11px;color:#666;margin-top:6px;">58% steps passed</div>
+  </div>
+
+  <!-- Meta -->
+  <div class="card" style="font-size:12px;color:#888;display:flex;gap:32px;flex-wrap:wrap;">
+    <div>🌐 <span style="color:#e0e0f0;">https://www.amazon.in</span></div>
+    <div>🕐 Started: <span style="color:#e0e0f0;">2026-03-16T15:48:37.613338</span></div>
+    <div>🏁 Finished: <span style="color:#e0e0f0;">2026-03-16T15:49:18.431324</span></div>
+  </div>
+
+  <!-- Steps -->
+  <div style="font-weight:700;color:#7c6cfc;margin-bottom:12px;font-size:13px;">
+    📋 STEP RESULTS
+  </div>
+  
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #ef4444;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">❌</span>
+            <span style="font-weight:600;color:#e0e0f0;">1. [TYPE] search input field</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">4812ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">role=link[search]</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">smart</code>
+          </div>
+          <pre style="background:#1a1a1a;color:#ef4444;padding:10px;border-radius:6px;font-size:11px;margin-top:6px;white-space:pre-wrap;">Locator.clear: Error: Element is not an <input>, <textarea> or [contenteditable] element
+Call log:
+waiting for get_by_role("link", name="search").first
+  -   locator resolved to <a role="link" tabindex="-1" id="nav-assist-search" data-behavior="navigate" href="javascript:void(0)" data-target="#twotabsearchtextbox" data-nav-assist-menu-item-index="1" aria-label="Search, alt, forward slash" aria-describedby="nav-assist-shortcut-help" class="nav-assistant-menu-item nav-assistant-link-item nav-assistant-keyboard-shortcut-item keyboard-shortcut-menu-container a-color-base a-color-link " data-actuators="[{"eventCode":"Slash","eventKey":"÷","isShiftRequired":false},{"eventCode"…>…</a>
+  -   fill("")
+  - attempting fill action
+  -   waiting for element to be visible, enabled and editable
+</pre>
+          <div style="margin-top:8px;"><img src="output/screenshots/test_770f6cc1_step_1_fail.png" style="max-width:600px;border-radius:6px;border:1px solid #ef444455;" alt="failure screenshot"/></div>
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #22c55e;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">✅</span>
+            <span style="font-weight:600;color:#e0e0f0;">2. [ASSERT] search results</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">452ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">role=link[search]</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">smart</code>
+          </div>
+          
+          
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #22c55e;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">✅</span>
+            <span style="font-weight:600;color:#e0e0f0;">3. [CLICK] filter by price above 50000</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">2000ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">role=link[filter]</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">smart</code>
+          </div>
+          
+          
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #22c55e;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">✅</span>
+            <span style="font-weight:600;color:#e0e0f0;">4. [SCROLL] results list</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">6202ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">role=link[list]</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">smart</code>
+          </div>
+          
+          
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #22c55e;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">✅</span>
+            <span style="font-weight:600;color:#e0e0f0;">5. [CLICK] first iphone product above 50000</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">5093ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">[name*="first"]</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">smart</code>
+          </div>
+          
+          
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #22c55e;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">✅</span>
+            <span style="font-weight:600;color:#e0e0f0;">6. [ASSERT] product page</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">1717ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">role=link[product]</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">smart</code>
+          </div>
+          
+          
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #22c55e;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">✅</span>
+            <span style="font-weight:600;color:#e0e0f0;">7. [CLICK] add to cart button</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">2422ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">role=link[add]</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">smart</code>
+          </div>
+          
+          
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #ef4444;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">❌</span>
+            <span style="font-weight:600;color:#e0e0f0;">8. [ASSERT] cart</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">375ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">None</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">None</code>
+          </div>
+          <pre style="background:#1a1a1a;color:#ef4444;padding:10px;border-radius:6px;font-size:11px;margin-top:6px;white-space:pre-wrap;">Element not found: 'cart'</pre>
+          <div style="margin-top:8px;"><img src="output/screenshots/test_770f6cc1_step_8_fail.png" style="max-width:600px;border-radius:6px;border:1px solid #ef444455;" alt="failure screenshot"/></div>
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #ef4444;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">❌</span>
+            <span style="font-weight:600;color:#e0e0f0;">9. [TYPE] search input field</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">312ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">None</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">None</code>
+          </div>
+          <pre style="background:#1a1a1a;color:#ef4444;padding:10px;border-radius:6px;font-size:11px;margin-top:6px;white-space:pre-wrap;">Element not found: 'search input field'</pre>
+          <div style="margin-top:8px;"><img src="output/screenshots/test_770f6cc1_step_9_fail.png" style="max-width:600px;border-radius:6px;border:1px solid #ef444455;" alt="failure screenshot"/></div>
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #22c55e;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">✅</span>
+            <span style="font-weight:600;color:#e0e0f0;">10. [ASSERT] no results message</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">125ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">role=link[no]</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">smart</code>
+          </div>
+          
+          
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #ef4444;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">❌</span>
+            <span style="font-weight:600;color:#e0e0f0;">11. [TYPE] search input field</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">219ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">None</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">None</code>
+          </div>
+          <pre style="background:#1a1a1a;color:#ef4444;padding:10px;border-radius:6px;font-size:11px;margin-top:6px;white-space:pre-wrap;">Element not found: 'search input field'</pre>
+          <div style="margin-top:8px;"><img src="output/screenshots/test_770f6cc1_step_11_fail.png" style="max-width:600px;border-radius:6px;border:1px solid #ef444455;" alt="failure screenshot"/></div>
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #ef4444;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">❌</span>
+            <span style="font-weight:600;color:#e0e0f0;">12. [ASSERT] homepage</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">359ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">None</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">None</code>
+          </div>
+          <pre style="background:#1a1a1a;color:#ef4444;padding:10px;border-radius:6px;font-size:11px;margin-top:6px;white-space:pre-wrap;">Element not found: 'homepage'</pre>
+          <div style="margin-top:8px;"><img src="output/screenshots/test_770f6cc1_step_12_fail.png" style="max-width:600px;border-radius:6px;border:1px solid #ef444455;" alt="failure screenshot"/></div>
+        </div>
+
+  <div style="text-align:center;color:#333;font-size:11px;margin-top:32px;">
+    Generated by Agentic AI Test Platform · 2026-03-16 15:49:18
+  </div>
+</body>
+</html>

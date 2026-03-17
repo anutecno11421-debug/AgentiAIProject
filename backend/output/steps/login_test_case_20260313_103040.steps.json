@@ -1,0 +1,62 @@
+{
+  "test_id": "test_671662e1",
+  "title": "Login Test Case",
+  "url": "https://qa.trustonic-alps.com/login",
+  "prompt": "navigate to the url login to the application\nuser name:anitha.amala\npassword:Trustonic@$20\n\ngive me positive and negative testcases",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-13T10:30:40.880836",
+  "total_steps": 5,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login page",
+      "value": "https://qa.trustonic-alps.com/login",
+      "gherkin": "Given I am on the login page",
+      "locator_element": "login_page"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala",
+      "gherkin": "When I enter \"anitha.amala\" into the username field",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Trustonic@$20",
+      "gherkin": "And I enter \"Trustonic@$20\" into the password field",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "gherkin": "And I click the login button",
+      "locator_element": "login_button"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "login success message",
+      "value": "Login successful",
+      "gherkin": "Then I should see a login success message",
+      "locator_element": "login_success_message"
+    }
+  ],
+  "clarifications": [
+    "What is the expected behavior after a successful login?",
+    "What is the expected error message for an invalid username or password?",
+    "Are there any specific validation rules for the username and password fields?"
+  ]
+}

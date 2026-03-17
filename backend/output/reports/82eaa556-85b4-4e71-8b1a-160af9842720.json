@@ -1,0 +1,77 @@
+{
+  "run_id": "82eaa556-85b4-4e71-8b1a-160af9842720",
+  "test_id": "test_c381dc7e",
+  "title": "Amazon Search Test",
+  "url": "https://www.amazon.in/",
+  "status": "passed",
+  "steps_total": 5,
+  "steps_passed": 5,
+  "steps_failed": 0,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "Amazon homepage",
+      "value": "https://www.amazon.in/",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 5233,
+      "locator_used": "https://www.amazon.in/",
+      "strategy_used": "url",
+      "healed": false
+    },
+    {
+      "step_id": "step_2",
+      "action": "type",
+      "target": "search input field",
+      "value": "5g mobile under 8000",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 5484,
+      "locator_used": "input[id*=\"search\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_3",
+      "action": "click",
+      "target": "search button",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1250,
+      "locator_used": "input[type=\"submit\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_4",
+      "action": "assert",
+      "target": "search results page",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2827,
+      "locator_used": "placeholder=\"search\"",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "at least one product",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1905,
+      "locator_used": "label=\"one\"",
+      "strategy_used": "smart",
+      "healed": false
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-17T14:28:37.079999",
+  "finished_at": "2026-03-17T14:29:08.659505",
+  "duration_ms": 16699
+}

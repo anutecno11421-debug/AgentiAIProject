@@ -1,0 +1,108 @@
+{
+  "test_id": "test_a918ef53",
+  "title": "Search and Add iPhone to Cart on Amazon",
+  "url": "https://amazon.in/",
+  "prompt": "Open amazon.in\nSearch iphone\nif mobile price is above 100000 click the first product\notherwise Scroll down 3 times\nCheck the prices if not found and goes to next page \nsearch for it till it found\nClicks that product and Add it to cart",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-17T10:30:09.329928",
+  "total_steps": 10,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "Amazon India website",
+      "value": "https://amazon.in/",
+      "gherkin": "Given I am on the Amazon India website",
+      "locator_element": "amazon_india_website"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "search input field",
+      "value": "iPhone",
+      "gherkin": "When I search for 'iPhone'",
+      "locator_element": "search_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "click",
+      "target": "search button",
+      "value": "",
+      "gherkin": "And I click the search button",
+      "locator_element": "search_button"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "assert",
+      "target": "first product price",
+      "value": "above 100000",
+      "gherkin": "Then I check if the price of the first product is above 100000",
+      "locator_element": "first_product_price"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "click",
+      "target": "first product",
+      "value": "",
+      "gherkin": "And I click the first product if its price is above 100000",
+      "locator_element": "first_product"
+    },
+    {
+      "step_number": 6,
+      "step_id": "step_6",
+      "action": "scroll",
+      "target": "page",
+      "value": "3 times",
+      "gherkin": "And I scroll down the page 3 times if the price is not above 100000",
+      "locator_element": "page"
+    },
+    {
+      "step_number": 7,
+      "step_id": "step_7",
+      "action": "assert",
+      "target": "product prices",
+      "value": "iPhone price",
+      "gherkin": "Then I check the prices of the products on the page",
+      "locator_element": "product_prices"
+    },
+    {
+      "step_number": 8,
+      "step_id": "step_8",
+      "action": "click",
+      "target": "next page button",
+      "value": "",
+      "gherkin": "And I click the next page button if the iPhone is not found",
+      "locator_element": "next_page_button"
+    },
+    {
+      "step_number": 9,
+      "step_id": "step_9",
+      "action": "click",
+      "target": "iPhone product",
+      "value": "",
+      "gherkin": "And I click the iPhone product when it is found",
+      "locator_element": "iphone_product"
+    },
+    {
+      "step_number": 10,
+      "step_id": "step_10",
+      "action": "click",
+      "target": "add to cart button",
+      "value": "",
+      "gherkin": "And I add the iPhone to cart",
+      "locator_element": "add_to_cart_button"
+    }
+  ],
+  "clarifications": [
+    "What is the exact condition to stop searching for the iPhone (e.g., maximum number of pages to search, specific error message)?",
+    "How to determine if the iPhone is 'not found' on a page?",
+    "What is the expected behavior if the iPhone price is above 100000 and there are multiple products on the first page?",
+    "What is the exact text to be used for searching (e.g., 'iPhone', 'Apple iPhone', etc.)?"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "test_id": "test_a66cddf6",
+  "title": "Login to Web Application",
+  "url": "https://qa.trustonic-alps.com/login",
+  "prompt": "navigate to the url\nlogin to the web application\nusername: anitha.amala\npassword: Trustonic@$20\nexpected result: user should be redirected to dashboard page\nerror message for invalid login: Invalid username or password",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-13T10:24:13.760569",
+  "total_steps": 6,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "URL",
+      "value": "https://qa.trustonic-alps.com/login",
+      "gherkin": "Given I am on the login page",
+      "locator_element": "url"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala",
+      "gherkin": "When I enter username 'anitha.amala'",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Trustonic@$20",
+      "gherkin": "And I enter password 'Trustonic@$20'",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "gherkin": "And I click on the login button",
+      "locator_element": "login_button"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "dashboard page",
+      "value": "visible",
+      "gherkin": "Then I should be redirected to the dashboard page",
+      "locator_element": "dashboard_page"
+    },
+    {
+      "step_number": 6,
+      "step_id": "step_6",
+      "action": "assert",
+      "target": "error message",
+      "value": "Invalid username or password",
+      "gherkin": "But if I enter invalid credentials, I should see an error message 'Invalid username or password'",
+      "locator_element": "error_message"
+    }
+  ],
+  "clarifications": [
+    "What is the exact locator for the username input field?",
+    "What is the exact locator for the password input field?",
+    "What is the exact locator for the login button?",
+    "What is the exact locator for the dashboard page?",
+    "What is the exact locator for the error message?"
+  ]
+}

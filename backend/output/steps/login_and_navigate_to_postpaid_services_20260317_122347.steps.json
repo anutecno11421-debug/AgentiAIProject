@@ -1,0 +1,89 @@
+{
+  "test_id": "test_da9260fc",
+  "title": "Login and Navigate to Postpaid Services",
+  "url": "https://qa.trustonic-alps.com/login",
+  "prompt": "navigate to the url login to the application\nuser name:anitha.amala\npassword:Trustonic@$20\ndomain:qa_automation\nclick on Login button\nwait and search Postpaid Services\nclick on Postpaid Services\n",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-17T12:23:47.912040",
+  "total_steps": 8,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "URL",
+      "value": "https://qa.trustonic-alps.com/login",
+      "gherkin": "Given I navigate to the login page",
+      "locator_element": "url"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala",
+      "gherkin": "When I enter the username 'anitha.amala'",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Trustonic@$20",
+      "gherkin": "And I enter the password 'Trustonic@$20'",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "type",
+      "target": "domain input field",
+      "value": "qa_automation",
+      "gherkin": "And I select the domain 'qa_automation'",
+      "locator_element": "domain_input_field"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "click",
+      "target": "Login button",
+      "value": "",
+      "gherkin": "And I click the Login button",
+      "locator_element": "login_button"
+    },
+    {
+      "step_number": 6,
+      "step_id": "step_6",
+      "action": "wait",
+      "target": "page load",
+      "value": "",
+      "gherkin": "And I wait for the page to load",
+      "locator_element": "page_load"
+    },
+    {
+      "step_number": 7,
+      "step_id": "step_7",
+      "action": "type",
+      "target": "search input field",
+      "value": "Postpaid Services",
+      "gherkin": "When I search for 'Postpaid Services'",
+      "locator_element": "search_input_field"
+    },
+    {
+      "step_number": 8,
+      "step_id": "step_8",
+      "action": "click",
+      "target": "Postpaid Services link/button",
+      "value": "",
+      "gherkin": "And I click on the Postpaid Services link/button",
+      "locator_element": "postpaid_services_link/button"
+    }
+  ],
+  "clarifications": [
+    "What is the expected outcome after clicking on the Postpaid Services button?",
+    "Are there any specific error messages or scenarios that need to be handled during the login process?",
+    "Is the 'Postpaid Services' search result expected to be a link, button, or a dropdown option?"
+  ]
+}

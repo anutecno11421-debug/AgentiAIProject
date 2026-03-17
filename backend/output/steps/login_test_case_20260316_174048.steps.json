@@ -1,0 +1,53 @@
+{
+  "test_id": "test_74736631",
+  "title": "Login Test Case",
+  "url": "https://app.crudexpert.com/login",
+  "prompt": "username:anitha.amala@dragonflytest.com\npassword:Testing@12345",
+  "test_type": "selenium_java",
+  "app_type": "unknown",
+  "generated": "2026-03-16T17:40:48.525444",
+  "total_steps": 4,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "https://app.crudexpert.com/login",
+      "value": "",
+      "gherkin": null,
+      "locator_element": "https://app.crudexpert.com/login"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala@dragonflytest.com",
+      "gherkin": null,
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Testing@12345",
+      "gherkin": null,
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "gherkin": null,
+      "locator_element": "login_button"
+    }
+  ],
+  "clarifications": [
+    "What is the expected outcome after entering the credentials?",
+    "Are there any specific error messages or success messages to be verified?",
+    "Is the login button visible and clickable by default or does it require some other action to be enabled?"
+  ]
+}

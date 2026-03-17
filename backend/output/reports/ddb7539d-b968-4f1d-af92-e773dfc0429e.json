@@ -1,0 +1,68 @@
+{
+  "run_id": "ddb7539d-b968-4f1d-af92-e773dfc0429e",
+  "test_id": "test_e806c30f",
+  "title": "Login Test Case",
+  "url": "https://app.crudexpert.com/login",
+  "status": "failed",
+  "steps_total": 4,
+  "steps_passed": 1,
+  "steps_failed": 3,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "https://app.crudexpert.com/login",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 20952,
+      "locator_used": "https://app.crudexpert.com/login",
+      "strategy_used": "url",
+      "healed": false
+    },
+    {
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "prathyusha.bandi@dragonflytest.com",
+      "status": "failed",
+      "error": "Element not found: 'username input field' \u2014 all healing attempts failed",
+      "screenshot": "output/screenshots/test_e806c30f_step_2_fail.png",
+      "duration_ms": 4983,
+      "locator_used": null,
+      "strategy_used": null,
+      "healed": false
+    },
+    {
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Saiprathyusha@123",
+      "status": "failed",
+      "error": "Element not found: 'password input field' \u2014 all healing attempts failed",
+      "screenshot": "output/screenshots/test_e806c30f_step_3_fail.png",
+      "duration_ms": 3750,
+      "locator_used": null,
+      "strategy_used": null,
+      "healed": false
+    },
+    {
+      "step_id": "step_4",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "status": "failed",
+      "error": "Element not found: 'login button' \u2014 all healing attempts failed",
+      "screenshot": "output/screenshots/test_e806c30f_step_4_fail.png",
+      "duration_ms": 3952,
+      "locator_used": null,
+      "strategy_used": null,
+      "healed": false
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-17T11:44:46.890826",
+  "finished_at": "2026-03-17T11:45:54.566634",
+  "duration_ms": 33637
+}

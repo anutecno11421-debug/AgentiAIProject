@@ -1,0 +1,101 @@
+{
+  "run_id": "dc9470fd-e784-4ac4-813a-cceec3c6aa54",
+  "test_id": "test_3d05d394",
+  "title": "Login and Navigate to Postpaid Services",
+  "url": "https://qa.trustonic-alps.com/login",
+  "status": "passed",
+  "steps_total": 7,
+  "steps_passed": 7,
+  "steps_failed": 0,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login page URL",
+      "value": "https://qa.trustonic-alps.com/login",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2343,
+      "locator_used": "https://qa.trustonic-alps.com/login",
+      "strategy_used": "url",
+      "healed": false
+    },
+    {
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2094,
+      "locator_used": "input[id*=\"user\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Trustonic@$20",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2031,
+      "locator_used": "input[type=\"password\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_4",
+      "action": "type",
+      "target": "domain input field",
+      "value": "qa_automation",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2077,
+      "locator_used": "input[id*=\"domain\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_5",
+      "action": "click",
+      "target": "signin button",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 656,
+      "locator_used": "button[type=\"submit\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_6",
+      "action": "wait",
+      "target": "page load",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1030,
+      "locator_used": null,
+      "strategy_used": "wait",
+      "healed": false
+    },
+    {
+      "step_id": "step_7",
+      "action": "click",
+      "target": "Postpaid Services link/button",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 577,
+      "locator_used": "button[type=\"submit\"]",
+      "strategy_used": "smart",
+      "healed": false
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-17T12:12:38.027297",
+  "finished_at": "2026-03-17T12:13:02.797303",
+  "duration_ms": 10808
+}

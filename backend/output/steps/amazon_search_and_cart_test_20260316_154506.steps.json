@@ -1,0 +1,125 @@
+{
+  "test_id": "test_f728b90e",
+  "title": "Amazon Search and Cart Test",
+  "url": "https://www.amazon.in",
+  "prompt": "1. Search for iphone \u2192 results appear2. Filter/scroll to find iphone above price 500003. Click on the product \u2192 product page opens  4. Add to cart \u2192 cart updates5. Search with invalid term \u2192 no results message6. Search empty \u2192 stays on homepage",
+  "test_type": "robot",
+  "app_type": "unknown",
+  "generated": "2026-03-16T15:45:06.416772",
+  "total_steps": 12,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "type",
+      "target": "search input field",
+      "value": "iphone",
+      "gherkin": "When I search for 'iphone'",
+      "locator_element": "search_input_field"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "assert",
+      "target": "search results",
+      "value": "results appear",
+      "gherkin": "Then I see search results",
+      "locator_element": "search_results"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "scroll",
+      "target": "search results",
+      "value": "",
+      "gherkin": "When I scroll through the search results",
+      "locator_element": "search_results"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "filter",
+      "target": "price filter",
+      "value": "above 50000",
+      "gherkin": "And I filter by price above 50000",
+      "locator_element": "price_filter"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "click",
+      "target": "iphone product",
+      "value": "",
+      "gherkin": "When I click on an iphone product",
+      "locator_element": "iphone_product"
+    },
+    {
+      "step_number": 6,
+      "step_id": "step_6",
+      "action": "assert",
+      "target": "product page",
+      "value": "product page opens",
+      "gherkin": "Then I see the product page",
+      "locator_element": "product_page"
+    },
+    {
+      "step_number": 7,
+      "step_id": "step_7",
+      "action": "click",
+      "target": "add to cart button",
+      "value": "",
+      "gherkin": "When I click the add to cart button",
+      "locator_element": "add_to_cart_button"
+    },
+    {
+      "step_number": 8,
+      "step_id": "step_8",
+      "action": "assert",
+      "target": "cart",
+      "value": "cart updates",
+      "gherkin": "Then I see the cart updated",
+      "locator_element": "cart"
+    },
+    {
+      "step_number": 9,
+      "step_id": "step_9",
+      "action": "type",
+      "target": "search input field",
+      "value": "invalid term",
+      "gherkin": "When I search for an invalid term",
+      "locator_element": "search_input_field"
+    },
+    {
+      "step_number": 10,
+      "step_id": "step_10",
+      "action": "assert",
+      "target": "no results message",
+      "value": "no results message",
+      "gherkin": "Then I see a no results message",
+      "locator_element": "no_results_message"
+    },
+    {
+      "step_number": 11,
+      "step_id": "step_11",
+      "action": "type",
+      "target": "search input field",
+      "value": "",
+      "gherkin": "When I search with an empty term",
+      "locator_element": "search_input_field"
+    },
+    {
+      "step_number": 12,
+      "step_id": "step_12",
+      "action": "assert",
+      "target": "homepage",
+      "value": "stays on homepage",
+      "gherkin": "Then I stay on the homepage",
+      "locator_element": "homepage"
+    }
+  ],
+  "clarifications": [
+    "What is the expected behavior when the user searches with an invalid term? Should it display a 'no results found' message or suggest related searches?",
+    "What is the expected behavior when the user searches with an empty term? Should it stay on the homepage or display an error message?",
+    "What is the exact text of the 'no results message' that should be displayed when searching with an invalid term?"
+  ]
+}

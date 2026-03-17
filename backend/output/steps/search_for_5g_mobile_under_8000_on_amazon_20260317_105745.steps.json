@@ -1,0 +1,61 @@
+{
+  "test_id": "test_81e31782",
+  "title": "Search for 5g mobile under 8000 on Amazon",
+  "url": "https://www.amazon.in/",
+  "prompt": "Navigate to https://www.amazon.in\nType \"5g mobile under 8000\" in the search field\nClick the search button\nVerify search results page loads\nVerify at least one product is displayed",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-17T10:57:45.527643",
+  "total_steps": 5,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "Amazon homepage",
+      "value": "https://www.amazon.in",
+      "gherkin": "Given I am on the Amazon homepage",
+      "locator_element": "amazon_homepage"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "search field",
+      "value": "5g mobile under 8000",
+      "gherkin": "When I enter '5g mobile under 8000' in the search field",
+      "locator_element": "search_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "click",
+      "target": "search button",
+      "value": "",
+      "gherkin": "And I click the search button",
+      "locator_element": "search_button"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "assert",
+      "target": "search results page",
+      "value": "loaded",
+      "gherkin": "Then the search results page is loaded",
+      "locator_element": "search_results_page"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "product list",
+      "value": "at least one product",
+      "gherkin": "And at least one product is displayed",
+      "locator_element": "product_list"
+    }
+  ],
+  "clarifications": [
+    "What is the expected minimum number of products to be displayed?",
+    "Are there any specific product details that need to be verified?"
+  ]
+}

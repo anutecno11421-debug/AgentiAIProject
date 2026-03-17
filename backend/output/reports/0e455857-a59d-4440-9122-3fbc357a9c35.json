@@ -1,0 +1,51 @@
+{
+  "run_id": "0e455857-a59d-4440-9122-3fbc357a9c35",
+  "test_id": "test_b36e6880",
+  "title": "Navigate to URL and click on BLOG",
+  "url": "https://rameshsoft.com/",
+  "status": "failed",
+  "steps_total": 3,
+  "steps_passed": 2,
+  "steps_failed": 1,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "https://rameshsoft.com/",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1967,
+      "locator_used": "https://rameshsoft.com/",
+      "strategy_used": "url"
+    },
+    {
+      "step_id": "step_2",
+      "action": "click",
+      "target": "BLOG link",
+      "value": "",
+      "status": "failed",
+      "error": "Element not found: 'BLOG link'",
+      "screenshot": "output/screenshots/test_b36e6880_step_2_fail.png",
+      "duration_ms": 344,
+      "locator_used": null,
+      "strategy_used": null
+    },
+    {
+      "step_id": "step_3",
+      "action": "assert",
+      "target": "BLOG page",
+      "value": "BLOG page title",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 406,
+      "locator_used": "[id*=\"page\"]",
+      "strategy_used": "smart"
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-16T15:29:34.052404",
+  "finished_at": "2026-03-16T15:29:52.076048",
+  "duration_ms": 2717
+}

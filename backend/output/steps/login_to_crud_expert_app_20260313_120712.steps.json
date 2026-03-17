@@ -1,0 +1,62 @@
+{
+  "test_id": "test_ba9726e8",
+  "title": "Login to CRUD Expert App",
+  "url": "https://app.crudexpert.com/login",
+  "prompt": "username:anitha.amala@dragonflytest.com\npassword:Testing@12345",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-13T12:07:12.427222",
+  "total_steps": 5,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login page",
+      "value": "https://app.crudexpert.com/login",
+      "gherkin": "Given I am on the login page",
+      "locator_element": "login_page"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala@dragonflytest.com",
+      "gherkin": "When I enter 'anitha.amala@dragonflytest.com' into the username field",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Testing@12345",
+      "gherkin": "And I enter 'Testing@12345' into the password field",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "gherkin": "And I click the login button",
+      "locator_element": "login_button"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "login success message or dashboard",
+      "value": "",
+      "gherkin": "Then I should see the dashboard or a success message",
+      "locator_element": "login_success_message_or_dashboard"
+    }
+  ],
+  "clarifications": [
+    "What is the expected outcome after successful login?",
+    "Are there any specific error messages to verify for incorrect credentials?",
+    "Is the app type web, mobile, or desktop?"
+  ]
+}

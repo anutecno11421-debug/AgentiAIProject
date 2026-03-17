@@ -1,0 +1,89 @@
+{
+  "run_id": "4ac4dade-2a6d-4a01-81d9-5a3e461cd1e1",
+  "test_id": "test_f615e4e5",
+  "title": "Login to Application",
+  "url": "https://qa.trustonic-alps.com/login",
+  "status": "passed",
+  "steps_total": 6,
+  "steps_passed": 6,
+  "steps_failed": 0,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login page",
+      "value": "https://qa.trustonic-alps.com/login",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2968,
+      "locator_used": "https://qa.trustonic-alps.com/login",
+      "strategy_used": "url",
+      "healed": false
+    },
+    {
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2155,
+      "locator_used": "input[id*=\"user\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Trustonic@$20",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2016,
+      "locator_used": "input[type=\"password\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_4",
+      "action": "type",
+      "target": "domain input field",
+      "value": "qa_automation",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2187,
+      "locator_used": "input[id*=\"domain\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_5",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 655,
+      "locator_used": "button[type=\"submit\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_6",
+      "action": "assert",
+      "target": "login success message",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 139,
+      "locator_used": "button[type=\"submit\"]",
+      "strategy_used": "smart",
+      "healed": false
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-17T06:21:43.764926",
+  "finished_at": "2026-03-17T06:22:06.168345",
+  "duration_ms": 10120
+}

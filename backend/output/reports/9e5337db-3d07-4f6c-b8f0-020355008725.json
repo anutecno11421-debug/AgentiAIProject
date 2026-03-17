@@ -1,0 +1,77 @@
+{
+  "run_id": "9e5337db-3d07-4f6c-b8f0-020355008725",
+  "test_id": "test_13d6468c",
+  "title": "Login Test Case",
+  "url": "https://app.crudexpert.com/login",
+  "status": "passed",
+  "steps_total": 5,
+  "steps_passed": 5,
+  "steps_failed": 0,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "https://app.crudexpert.com/login",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1359,
+      "locator_used": "https://app.crudexpert.com/login",
+      "strategy_used": "url",
+      "healed": false
+    },
+    {
+      "step_id": "step_2",
+      "action": "type",
+      "target": "email input field",
+      "value": "prathyusha.bandi@dragonflytest.com",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 3625,
+      "locator_used": "input[type=\"email\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Testing@123",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1719,
+      "locator_used": "input[type=\"password\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_4",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 578,
+      "locator_used": "button[type=\"submit\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "login success message or dashboard",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 93,
+      "locator_used": "button[type=\"submit\"]",
+      "strategy_used": "smart",
+      "healed": false
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-17T11:43:48.246382",
+  "finished_at": "2026-03-17T11:44:06.931184",
+  "duration_ms": 7374
+}

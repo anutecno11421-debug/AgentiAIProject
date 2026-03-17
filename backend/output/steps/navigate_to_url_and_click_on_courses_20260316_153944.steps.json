@@ -1,0 +1,44 @@
+{
+  "test_id": "test_b7614118",
+  "title": "Navigate to URL and Click on Courses",
+  "url": "https://rameshsoft.com",
+  "prompt": "navigate to the url and click on the courses",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-16T15:39:44.339252",
+  "total_steps": 3,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "https://rameshsoft.com",
+      "value": "",
+      "gherkin": "Given I navigate to https://rameshsoft.com",
+      "locator_element": "https://rameshsoft.com"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "click",
+      "target": "courses link",
+      "value": "",
+      "gherkin": "When I click on the courses link",
+      "locator_element": "courses_link"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "assert",
+      "target": "courses page",
+      "value": "courses page is displayed",
+      "gherkin": "Then the courses page is displayed",
+      "locator_element": "courses_page"
+    }
+  ],
+  "clarifications": [
+    "What is the expected outcome after clicking on the 'courses' link?",
+    "Are there any specific courses that need to be verified?",
+    "Is the 'courses' link present on the homepage or does it require navigation to a different page?"
+  ]
+}

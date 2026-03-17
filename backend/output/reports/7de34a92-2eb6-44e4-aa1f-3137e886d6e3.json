@@ -1,0 +1,56 @@
+{
+  "run_id": "7de34a92-2eb6-44e4-aa1f-3137e886d6e3",
+  "test_id": "test_140e2d80",
+  "title": "Login Test Case",
+  "url": "https://app.crudexpert.com/login",
+  "status": "failed",
+  "steps_total": 3,
+  "steps_passed": 0,
+  "steps_failed": 3,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala@dragonflytest.com",
+      "status": "failed",
+      "error": "Element not found: 'username input field' \u2014 all healing attempts failed",
+      "screenshot": "output/screenshots/test_140e2d80_step_1_fail.png",
+      "duration_ms": 5202,
+      "locator_used": null,
+      "strategy_used": null,
+      "healed": false
+    },
+    {
+      "step_id": "step_2",
+      "action": "type",
+      "target": "password input field",
+      "value": "Saiprathyusha@123",
+      "status": "failed",
+      "error": "Element not found: 'password input field' \u2014 all healing attempts failed",
+      "screenshot": "output/screenshots/test_140e2d80_step_2_fail.png",
+      "duration_ms": 3906,
+      "locator_used": null,
+      "strategy_used": null,
+      "healed": false
+    },
+    {
+      "step_id": "step_3",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "status": "failed",
+      "error": "Element not found: 'login button' \u2014 all healing attempts failed",
+      "screenshot": "output/screenshots/test_140e2d80_step_3_fail.png",
+      "duration_ms": 3811,
+      "locator_used": null,
+      "strategy_used": null,
+      "healed": false
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-17T11:58:59.442553",
+  "finished_at": "2026-03-17T11:59:44.655947",
+  "duration_ms": 12919
+}

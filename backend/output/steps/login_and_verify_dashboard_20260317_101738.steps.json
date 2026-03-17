@@ -1,0 +1,82 @@
+{
+  "test_id": "test_129b45cf",
+  "title": "Login and Verify Dashboard",
+  "url": "https://qa.trustonic-alps.com/login",
+  "prompt": "navigate to the url login to the application\nuser name:anitha.amala\npassword:Trustonic@$20\ndomain:qa_automation\nVerify that the user is redirected to the dashboard\nVerify the page title contains \"Dashboard\"",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-17T10:17:38.614952",
+  "total_steps": 7,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "URL https://qa.trustonic-alps.com/login",
+      "value": "",
+      "gherkin": "Given I navigate to the url \"https://qa.trustonic-alps.com/login\"",
+      "locator_element": "url_https://qa.trustonic-alps.com/login"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala",
+      "gherkin": "When I enter \"anitha.amala\" in the username field",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Trustonic@$20",
+      "gherkin": "And I enter \"Trustonic@$20\" in the password field",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "type",
+      "target": "domain input field",
+      "value": "qa_automation",
+      "gherkin": "And I enter \"qa_automation\" in the domain field",
+      "locator_element": "domain_input_field"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "gherkin": "And I click the login button",
+      "locator_element": "login_button"
+    },
+    {
+      "step_number": 6,
+      "step_id": "step_6",
+      "action": "assert",
+      "target": "page title",
+      "value": "Dashboard",
+      "gherkin": "Then the page title should contain \"Dashboard\"",
+      "locator_element": "page_title"
+    },
+    {
+      "step_number": 7,
+      "step_id": "step_7",
+      "action": "assert",
+      "target": "current URL",
+      "value": "dashboard page URL",
+      "gherkin": "And the current URL should be the dashboard page URL",
+      "locator_element": "current_url"
+    }
+  ],
+  "clarifications": [
+    "What is the exact element identifier (e.g. id, class, name) for the username input field?",
+    "What is the exact element identifier (e.g. id, class, name) for the password input field?",
+    "What is the exact element identifier (e.g. id, class, name) for the domain input field?",
+    "What is the exact element identifier (e.g. id, class, name) for the login button?",
+    "What is the expected time for the page to load and the user to be redirected to the dashboard?"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "test_id": "test_06d07a87",
+  "title": "Login to Application",
+  "url": "https://qa.trustonic-alps.com/login",
+  "prompt": "navigate to the url login to the application\nuser name:anitha.amala\npassword:Trustonic@$20\ndomain:qa_automation",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-16T15:19:01.180149",
+  "total_steps": 5,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login page",
+      "value": "https://qa.trustonic-alps.com/login",
+      "gherkin": "Given I am on the login page",
+      "locator_element": "login_page"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala",
+      "gherkin": "When I enter username 'anitha.amala'",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Trustonic@$20",
+      "gherkin": "And I enter password 'Trustonic@$20'",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "type",
+      "target": "domain input field",
+      "value": "qa_automation",
+      "gherkin": "And I select domain 'qa_automation'",
+      "locator_element": "domain_input_field"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "gherkin": "And I click the login button",
+      "locator_element": "login_button"
+    }
+  ],
+  "clarifications": [
+    "What is the expected outcome after successful login?",
+    "Are there any specific error messages or handling for incorrect credentials?",
+    "Is the application type (web, mobile, desktop) relevant for this test case?"
+  ]
+}

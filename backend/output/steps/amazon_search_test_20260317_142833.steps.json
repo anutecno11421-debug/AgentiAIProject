@@ -1,0 +1,62 @@
+{
+  "test_id": "test_c381dc7e",
+  "title": "Amazon Search Test",
+  "url": "https://www.amazon.in/",
+  "prompt": "Navigate to URL\nType \"5g mobile under 8000\" in the search field\nClick the search button\nVerify search results page loads\nVerify at least one product is displayed",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-17T14:28:33.406411",
+  "total_steps": 5,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "Amazon homepage",
+      "value": "https://www.amazon.in/",
+      "gherkin": "Given the Amazon homepage is open",
+      "locator_element": "amazon_homepage"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "search input field",
+      "value": "5g mobile under 8000",
+      "gherkin": "When I type \"5g mobile under 8000\" in the search field",
+      "locator_element": "search_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "click",
+      "target": "search button",
+      "value": "",
+      "gherkin": "And I click the search button",
+      "locator_element": "search_button"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "assert",
+      "target": "search results page",
+      "value": "",
+      "gherkin": "Then the search results page is loaded",
+      "locator_element": "search_results_page"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "at least one product",
+      "value": "",
+      "gherkin": "And at least one product is displayed",
+      "locator_element": "at_least_one_product"
+    }
+  ],
+  "clarifications": [
+    "Is the search button a submit button or an icon?",
+    "What is the expected product on the search results page?",
+    "Are there any specific product details to verify on the search results page?"
+  ]
+}

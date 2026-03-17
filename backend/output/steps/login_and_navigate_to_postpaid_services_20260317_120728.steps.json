@@ -1,0 +1,70 @@
+{
+  "test_id": "test_6ed17452",
+  "title": "Login and Navigate to Postpaid Services",
+  "url": "https://qa.trustonic-alps.com/login",
+  "prompt": "navigate to the url login to the application\nuser name:anitha.amala\npassword:Trustonic@$20\ndomain:qa_automation\nclick on signin button\nclick on postpaid services\n",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-17T12:07:28.993211",
+  "total_steps": 6,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login page",
+      "value": "https://qa.trustonic-alps.com/login",
+      "gherkin": "Given I am on the login page",
+      "locator_element": "login_page"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala",
+      "gherkin": "When I enter 'anitha.amala' into the username field",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Trustonic@$20",
+      "gherkin": "And I enter 'Trustonic@$20' into the password field",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "type",
+      "target": "domain input field",
+      "value": "qa_automation",
+      "gherkin": "And I enter 'qa_automation' into the domain field",
+      "locator_element": "domain_input_field"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "click",
+      "target": "signin button",
+      "value": "",
+      "gherkin": "And I click the signin button",
+      "locator_element": "signin_button"
+    },
+    {
+      "step_number": 6,
+      "step_id": "step_6",
+      "action": "click",
+      "target": "postpaid services button",
+      "value": "",
+      "gherkin": "And I click the postpaid services button",
+      "locator_element": "postpaid_services_button"
+    }
+  ],
+  "clarifications": [
+    "What is the expected outcome after clicking on the 'Postpaid Services' button?",
+    "Are there any specific error messages or validation rules for the username, password, or domain fields?"
+  ]
+}

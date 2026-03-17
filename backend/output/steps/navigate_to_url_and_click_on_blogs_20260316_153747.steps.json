@@ -1,0 +1,43 @@
+{
+  "test_id": "test_81dc2de3",
+  "title": "Navigate to URL and Click on BLOGS",
+  "url": "https://rameshsoft.com",
+  "prompt": "navigate to the url and click on BLOGS",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-16T15:37:47.203905",
+  "total_steps": 3,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "https://rameshsoft.com",
+      "value": "",
+      "gherkin": "Given I navigate to https://rameshsoft.com",
+      "locator_element": "https://rameshsoft.com"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "click",
+      "target": "BLOGS link",
+      "value": "",
+      "gherkin": "When I click on BLOGS",
+      "locator_element": "blogs_link"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "assert",
+      "target": "BLOGS page",
+      "value": "BLOGS page is displayed",
+      "gherkin": "Then I should see the BLOGS page",
+      "locator_element": "blogs_page"
+    }
+  ],
+  "clarifications": [
+    "What is the expected outcome after clicking on BLOGS?",
+    "Are there any specific blogs to be validated after clicking on BLOGS?"
+  ]
+}

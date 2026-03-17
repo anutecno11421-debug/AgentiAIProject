@@ -1,0 +1,83 @@
+{
+  "run_id": "dd973378-58b7-4288-a730-416f207c80ae",
+  "test_id": "test_a3ca00f0",
+  "title": "Login to Application",
+  "url": "https://qa.trustonic-alps.com/login",
+  "status": "passed",
+  "steps_total": 6,
+  "steps_passed": 6,
+  "steps_failed": 0,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login page",
+      "value": "https://qa.trustonic-alps.com/login",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2577,
+      "locator_used": "https://qa.trustonic-alps.com/login",
+      "strategy_used": "url"
+    },
+    {
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2094,
+      "locator_used": "label=\"username\"",
+      "strategy_used": "smart"
+    },
+    {
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Trustonic@$20",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2032,
+      "locator_used": "label=\"password\"",
+      "strategy_used": "smart"
+    },
+    {
+      "step_id": "step_4",
+      "action": "type",
+      "target": "domain input field",
+      "value": "qa_automation",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2047,
+      "locator_used": "label=\"domain\"",
+      "strategy_used": "smart"
+    },
+    {
+      "step_id": "step_5",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 657,
+      "locator_used": "[id*=\"login\"]",
+      "strategy_used": "smart"
+    },
+    {
+      "step_id": "step_6",
+      "action": "assert",
+      "target": "login success message",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 125,
+      "locator_used": "[id*=\"login\"]",
+      "strategy_used": "smart"
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-16T14:42:19.788262",
+  "finished_at": "2026-03-16T14:42:41.569153",
+  "duration_ms": 9532
+}

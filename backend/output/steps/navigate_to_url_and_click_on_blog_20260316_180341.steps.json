@@ -1,0 +1,43 @@
+{
+  "test_id": "test_6a4abdf2",
+  "title": "Navigate to URL and click on blog",
+  "url": "https://rameshsoft.com",
+  "prompt": "navigate to the url and click on blog",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-16T18:03:41.586404",
+  "total_steps": 3,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "https://rameshsoft.com",
+      "value": "",
+      "gherkin": "Given I navigate to https://rameshsoft.com",
+      "locator_element": "https://rameshsoft.com"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "click",
+      "target": "blog link",
+      "value": "",
+      "gherkin": "When I click on the blog link",
+      "locator_element": "blog_link"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "assert",
+      "target": "blog page",
+      "value": "is displayed",
+      "gherkin": "Then the blog page is displayed",
+      "locator_element": "blog_page"
+    }
+  ],
+  "clarifications": [
+    "What is the expected outcome after clicking on the blog link?",
+    "Are there any specific blog articles that need to be verified?"
+  ]
+}

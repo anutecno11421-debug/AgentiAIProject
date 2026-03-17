@@ -1,0 +1,73 @@
+{
+  "test_id": "test_31f86433",
+  "title": "Login to Dashboard",
+  "url": "https://qa.trustonic-alps.com/login",
+  "prompt": "Enter \"anitha.amala\" in the username field\nEnter \"Trustonic@$20\" in the password field  \nEnter \"qa_automation\" in the domain field\nClick the Login button\nVerify that the user is redirected to the dashboard\nVerify the page title contains \"Dashboard\"",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-17T10:16:01.293618",
+  "total_steps": 6,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "type",
+      "target": "username field",
+      "value": "anitha.amala",
+      "gherkin": "When I enter \"anitha.amala\" in the username field",
+      "locator_element": "username_field"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "password field",
+      "value": "Trustonic@$20",
+      "gherkin": "And I enter \"Trustonic@$20\" in the password field",
+      "locator_element": "password_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "domain field",
+      "value": "qa_automation",
+      "gherkin": "And I enter \"qa_automation\" in the domain field",
+      "locator_element": "domain_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "click",
+      "target": "Login button",
+      "value": "",
+      "gherkin": "And I click the Login button",
+      "locator_element": "login_button"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "page URL",
+      "value": "dashboard page URL",
+      "gherkin": "Then I should be redirected to the dashboard page",
+      "locator_element": "page_url"
+    },
+    {
+      "step_number": 6,
+      "step_id": "step_6",
+      "action": "assert",
+      "target": "page title",
+      "value": "Dashboard",
+      "gherkin": "And the page title should contain \"Dashboard\"",
+      "locator_element": "page_title"
+    }
+  ],
+  "clarifications": [
+    "What is the exact locator for the username field?",
+    "What is the exact locator for the password field?",
+    "What is the exact locator for the domain field?",
+    "What is the exact locator for the Login button?",
+    "What is the expected URL of the dashboard page?"
+  ]
+}

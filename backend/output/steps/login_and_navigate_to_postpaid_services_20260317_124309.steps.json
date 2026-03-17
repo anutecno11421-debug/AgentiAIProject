@@ -1,0 +1,97 @@
+{
+  "test_id": "test_5eccb61a",
+  "title": "Login and Navigate to Postpaid Services",
+  "url": "https://qa.trustonic-alps.com/login",
+  "prompt": "navigate to the url login to the application\nuser name:anitha.amala\npassword:Trustonic@$20\ndomain:qa_automation\nClick on Login button\nVerify that the user is successfully logged in\nwait and\nClick on \"Postpaid Services\"\nVerify that the Postpaid Services page is displayed\n",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-17T12:43:09.341264",
+  "total_steps": 9,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login page",
+      "value": "https://qa.trustonic-alps.com/login",
+      "gherkin": "Given I am on the login page",
+      "locator_element": "login_page"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala",
+      "gherkin": "When I enter username as \"anitha.amala\"",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Trustonic@$20",
+      "gherkin": "And I enter password as \"Trustonic@$20\"",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "type",
+      "target": "domain input field",
+      "value": "qa_automation",
+      "gherkin": "And I enter domain as \"qa_automation\"",
+      "locator_element": "domain_input_field"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "click",
+      "target": "Login button",
+      "value": "",
+      "gherkin": "And I click on the Login button",
+      "locator_element": "login_button"
+    },
+    {
+      "step_number": 6,
+      "step_id": "step_6",
+      "action": "assert",
+      "target": "successful login verification element",
+      "value": "",
+      "gherkin": "Then I should see the dashboard or a successful login message",
+      "locator_element": "successful_login_verification_element"
+    },
+    {
+      "step_number": 7,
+      "step_id": "step_7",
+      "action": "wait",
+      "target": "",
+      "value": "",
+      "gherkin": "And I wait for the page to load",
+      "locator_element": ""
+    },
+    {
+      "step_number": 8,
+      "step_id": "step_8",
+      "action": "click",
+      "target": "Postpaid Services link or button",
+      "value": "",
+      "gherkin": "When I click on the Postpaid Services link",
+      "locator_element": "postpaid_services_link_or_button"
+    },
+    {
+      "step_number": 9,
+      "step_id": "step_9",
+      "action": "assert",
+      "target": "Postpaid Services page verification element",
+      "value": "",
+      "gherkin": "Then I should see the Postpaid Services page",
+      "locator_element": "postpaid_services_page_verification_element"
+    }
+  ],
+  "clarifications": [
+    "What is the expected text or element to verify successful login?",
+    "What is the expected text or element to verify Postpaid Services page is displayed?"
+  ]
+}

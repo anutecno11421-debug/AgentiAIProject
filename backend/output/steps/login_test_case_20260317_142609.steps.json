@@ -1,0 +1,61 @@
+{
+  "test_id": "test_c22dc2a8",
+  "title": "Login Test Case",
+  "url": "https://app.crudexpert.com/login",
+  "prompt": "username:anitha.amala@dragonflytest.com\npassword:Testing@12345\nusername:prathyusha.bandi@dragonflytest.com\npassword:Saiprathyusha@123\nclick on login button\n",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-17T14:26:09.939017",
+  "total_steps": 5,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala@dragonflytest.com",
+      "gherkin": "Given the username is 'anitha.amala@dragonflytest.com'",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "password input field",
+      "value": "Testing@12345",
+      "gherkin": "When the password is 'Testing@12345'",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "username input field",
+      "value": "prathyusha.bandi@dragonflytest.com",
+      "gherkin": "Given the username is 'prathyusha.bandi@dragonflytest.com'",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "type",
+      "target": "password input field",
+      "value": "Saiprathyusha@123",
+      "gherkin": "When the password is 'Saiprathyusha@123'",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "click",
+      "target": "login button",
+      "value": null,
+      "gherkin": "Then the login button is clicked",
+      "locator_element": "login_button"
+    }
+  ],
+  "clarifications": [
+    "What type of application is this (e.g. web, mobile, desktop)?",
+    "Is the application using any authentication mechanisms other than username and password?"
+  ]
+}

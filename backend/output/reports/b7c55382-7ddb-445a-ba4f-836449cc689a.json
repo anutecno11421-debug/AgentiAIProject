@@ -1,0 +1,51 @@
+{
+  "run_id": "b7c55382-7ddb-445a-ba4f-836449cc689a",
+  "test_id": "test_4cd4b05b",
+  "title": "Navigate to URL and Click on Courses",
+  "url": "https://rameshsoft.com/",
+  "status": "failed",
+  "steps_total": 3,
+  "steps_passed": 2,
+  "steps_failed": 1,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "https://rameshsoft.com/",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2016,
+      "locator_used": "https://rameshsoft.com/",
+      "strategy_used": "url"
+    },
+    {
+      "step_id": "step_2",
+      "action": "click",
+      "target": "courses link",
+      "value": "",
+      "status": "failed",
+      "error": "Element not found: 'courses link'",
+      "screenshot": "output/screenshots/test_4cd4b05b_step_2_fail.png",
+      "duration_ms": 359,
+      "locator_used": null,
+      "strategy_used": null
+    },
+    {
+      "step_id": "step_3",
+      "action": "assert",
+      "target": "courses page",
+      "value": "courses page is displayed",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 406,
+      "locator_used": "[id*=\"page\"]",
+      "strategy_used": "smart"
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-16T15:27:28.635516",
+  "finished_at": "2026-03-16T15:27:46.868341",
+  "duration_ms": 2781
+}

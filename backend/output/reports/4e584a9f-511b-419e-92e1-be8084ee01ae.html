@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login to Application — Test Report</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0a0a12; color: #e0e0f0;
+         font-family: 'JetBrains Mono', monospace; padding: 32px 24px; }
+  code { font-family: inherit; }
+  .card { background: rgba(255,255,255,0.03); border: 1px solid #2a2a3a;
+           border-radius: 12px; padding: 20px 24px; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+  <div style="text-align:center;margin-bottom:36px;">
+    <div style="font-size:26px;font-weight:800;
+         background:linear-gradient(135deg,#00f5c4,#7c6cfc);
+         -webkit-background-clip:text;-webkit-text-fill-color:transparent;">
+      ⚗️ Agentic AI Test Report
+    </div>
+    <div style="color:#666;font-size:12px;margin-top:6px;">Run ID: 4e584a9f-511b-419e-92e1-be8084ee01ae</div>
+  </div>
+
+  <!-- Summary Card -->
+  <div class="card">
+    <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+      <div>
+        <div style="font-size:22px;font-weight:800;color:#ef4444;">
+          ❌ FAILED
+        </div>
+        <div style="color:#888;font-size:12px;margin-top:4px;">Login to Application</div>
+      </div>
+      <div style="margin-left:auto;display:flex;gap:24px;text-align:center;">
+        <div><div style="font-size:20px;font-weight:700;color:#22c55e;">2</div>
+             <div style="font-size:11px;color:#666;">Passed</div></div>
+        <div><div style="font-size:20px;font-weight:700;color:#ef4444;">3</div>
+             <div style="font-size:11px;color:#666;">Failed</div></div>
+        <div><div style="font-size:20px;font-weight:700;color:#f59e0b;">0</div>
+             <div style="font-size:11px;color:#666;">Healed</div></div>
+        <div><div style="font-size:20px;font-weight:700;color:#7c6cfc;">35666ms</div>
+             <div style="font-size:11px;color:#666;">Duration</div></div>
+      </div>
+    </div>
+
+    <!-- Progress bar -->
+    <div style="background:#1a1a2e;border-radius:4px;height:6px;margin-top:16px;">
+      <div style="background:#22c55e;width:40%;height:100%;border-radius:4px;"></div>
+    </div>
+    <div style="font-size:11px;color:#666;margin-top:6px;">40% steps passed</div>
+  </div>
+
+  <!-- Meta -->
+  <div class="card" style="font-size:12px;color:#888;display:flex;gap:32px;flex-wrap:wrap;">
+    <div>🌐 <span style="color:#e0e0f0;">https://qa.trustonic-alps.com/login</span></div>
+    <div>🕐 Started: <span style="color:#e0e0f0;">2026-03-16T14:22:23.503018</span></div>
+    <div>🏁 Finished: <span style="color:#e0e0f0;">2026-03-16T14:23:29.215056</span></div>
+  </div>
+
+  <!-- Steps -->
+  <div style="font-weight:700;color:#7c6cfc;margin-bottom:12px;font-size:13px;">
+    📋 STEP RESULTS
+  </div>
+  
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #22c55e;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">✅</span>
+            <span style="font-weight:600;color:#e0e0f0;">1. [NAVIGATE] login page URL</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">2592ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">—</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">—</code>
+          </div>
+          
+          
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #ef4444;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">❌</span>
+            <span style="font-weight:600;color:#e0e0f0;">2. [TYPE] username input field</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">202ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">—</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">—</code>
+          </div>
+          <pre style="background:#1a1a1a;color:#ef4444;padding:10px;border-radius:6px;font-size:11px;margin-top:6px;white-space:pre-wrap;">Element not found: 'username input field'</pre>
+          <div style="margin-top:8px;"><img src="output/screenshots/test_99b7a796_step_2_fail.png" style="max-width:600px;border-radius:6px;border:1px solid #ef444455;" alt="failure screenshot"/></div>
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #22c55e;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">✅</span>
+            <span style="font-weight:600;color:#e0e0f0;">3. [TYPE] password input field</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">2155ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">—</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">—</code>
+          </div>
+          
+          
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #ef4444;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">❌</span>
+            <span style="font-weight:600;color:#e0e0f0;">4. [TYPE] domain input field</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">140ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">—</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">—</code>
+          </div>
+          <pre style="background:#1a1a1a;color:#ef4444;padding:10px;border-radius:6px;font-size:11px;margin-top:6px;white-space:pre-wrap;">Element not found: 'domain input field'</pre>
+          <div style="margin-top:8px;"><img src="output/screenshots/test_99b7a796_step_4_fail.png" style="max-width:600px;border-radius:6px;border:1px solid #ef444455;" alt="failure screenshot"/></div>
+        </div>
+        <div style="border:1px solid #2a2a3a;border-left:3px solid #ef4444;
+             border-radius:8px;padding:14px 18px;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:14px;">❌</span>
+            <span style="font-weight:600;color:#e0e0f0;">5. [CLICK] login button</span>
+            
+            <span style="margin-left:auto;color:#666;font-size:11px;">30577ms</span>
+          </div>
+          <div style="margin-top:6px;font-size:12px;color:#888;">
+            Locator: <code style="color:#7c6cfc;">—</code>
+            &nbsp;·&nbsp; Strategy: <code style="color:#00f5c4;">—</code>
+          </div>
+          <pre style="background:#1a1a1a;color:#ef4444;padding:10px;border-radius:6px;font-size:11px;margin-top:6px;white-space:pre-wrap;">Locator.click: Timeout 30000ms exceeded.
+Call log:
+waiting for locator("button[type=\"submit\"]").first
+  -   locator resolved to <button disabled type="submit" class="ant-btn css-1an8sr3 ant-btn-primary ant-btn-lg">…</button>
+  - attempting click action
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #1
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #2
+  -   waiting 20ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #3
+  -   waiting 100ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #4
+  -   waiting 100ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #5
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #6
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #7
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #8
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #9
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #10
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #11
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #12
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #13
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #14
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #15
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #16
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #17
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #18
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #19
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #20
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #21
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #22
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #23
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #24
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #25
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #26
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #27
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #28
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #29
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #30
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #31
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #32
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #33
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #34
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #35
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #36
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #37
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #38
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #39
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #40
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #41
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #42
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #43
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #44
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #45
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #46
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #47
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #48
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #49
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #50
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #51
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #52
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #53
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #54
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #55
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #56
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #57
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #58
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #59
+  -   waiting 500ms
+  -   waiting for element to be visible, enabled and stable
+  -   element is not enabled
+  - retrying click action, attempt #60
+  -   waiting 500ms
+</pre>
+          <div style="margin-top:8px;"><img src="output/screenshots/test_99b7a796_step_5_fail.png" style="max-width:600px;border-radius:6px;border:1px solid #ef444455;" alt="failure screenshot"/></div>
+        </div>
+
+  <div style="text-align:center;color:#333;font-size:11px;margin-top:32px;">
+    Generated by Agentic AI Test Platform · 2026-03-16 14:23:29
+  </div>
+</body>
+</html>

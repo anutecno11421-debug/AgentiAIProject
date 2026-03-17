@@ -1,0 +1,125 @@
+{
+  "test_id": "test_52b136a3",
+  "title": "Amazon Search and Product Test",
+  "url": "https://www.amazon.in",
+  "prompt": "1. Search for iphone \u2192 results appear\n2. Filter/scroll to find iphone above price 50000\n3. Click on the product \u2192 product page opens  \n4. Add to cart \u2192 cart updates\n5. Search with invalid term \u2192 no results message\n6. Search empty \u2192 stays on homepage",
+  "test_type": "robot",
+  "app_type": "unknown",
+  "generated": "2026-03-16T15:49:27.099317",
+  "total_steps": 12,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "type",
+      "target": "search input field",
+      "value": "iphone",
+      "gherkin": "When user searches for 'iphone'",
+      "locator_element": "search_input_field"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "assert",
+      "target": "search results",
+      "value": "results appear",
+      "gherkin": "Then search results appear",
+      "locator_element": "search_results"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "scroll",
+      "target": "search results",
+      "value": "",
+      "gherkin": "When user scrolls through search results",
+      "locator_element": "search_results"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "assert",
+      "target": "product price",
+      "value": "above 50000",
+      "gherkin": "Then product price is above 50000",
+      "locator_element": "product_price"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "click",
+      "target": "product link",
+      "value": "",
+      "gherkin": "When user clicks on the product",
+      "locator_element": "product_link"
+    },
+    {
+      "step_number": 6,
+      "step_id": "step_6",
+      "action": "assert",
+      "target": "product page",
+      "value": "product page opens",
+      "gherkin": "Then product page opens",
+      "locator_element": "product_page"
+    },
+    {
+      "step_number": 7,
+      "step_id": "step_7",
+      "action": "click",
+      "target": "add to cart button",
+      "value": "",
+      "gherkin": "When user adds product to cart",
+      "locator_element": "add_to_cart_button"
+    },
+    {
+      "step_number": 8,
+      "step_id": "step_8",
+      "action": "assert",
+      "target": "cart",
+      "value": "cart updates",
+      "gherkin": "Then cart updates",
+      "locator_element": "cart"
+    },
+    {
+      "step_number": 9,
+      "step_id": "step_9",
+      "action": "type",
+      "target": "search input field",
+      "value": "invalid term",
+      "gherkin": "When user searches with invalid term",
+      "locator_element": "search_input_field"
+    },
+    {
+      "step_number": 10,
+      "step_id": "step_10",
+      "action": "assert",
+      "target": "no results message",
+      "value": "no results message",
+      "gherkin": "Then no results message appears",
+      "locator_element": "no_results_message"
+    },
+    {
+      "step_number": 11,
+      "step_id": "step_11",
+      "action": "type",
+      "target": "search input field",
+      "value": "",
+      "gherkin": "When user searches with empty term",
+      "locator_element": "search_input_field"
+    },
+    {
+      "step_number": 12,
+      "step_id": "step_12",
+      "action": "assert",
+      "target": "homepage",
+      "value": "stays on homepage",
+      "gherkin": "Then user stays on homepage",
+      "locator_element": "homepage"
+    }
+  ],
+  "clarifications": [
+    "What is the expected behavior when adding a product to cart if the user is not logged in?",
+    "What is the exact text of the 'no results message'?",
+    "Is there a specific price filter option above 50000 that needs to be selected or should the test scroll through all results to find a product above 50000?"
+  ]
+}

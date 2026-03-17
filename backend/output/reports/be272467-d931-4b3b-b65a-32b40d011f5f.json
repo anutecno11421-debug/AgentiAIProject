@@ -1,0 +1,30 @@
+{
+  "run_id": "be272467-d931-4b3b-b65a-32b40d011f5f",
+  "test_id": "test_c22dc2a8",
+  "title": "Login Test Case",
+  "url": "https://app.crudexpert.com/login",
+  "status": "failed",
+  "steps_total": 1,
+  "steps_passed": 0,
+  "steps_failed": 1,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala@dragonflytest.com",
+      "status": "failed",
+      "error": "Page.wait_for_timeout: Target page, context or browser has been closed",
+      "screenshot": null,
+      "duration_ms": 1686,
+      "locator_used": null,
+      "strategy_used": null,
+      "healed": false
+    }
+  ],
+  "error": "TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed\nTraceback (most recent call last):\n  File \"D:\\all\\agentic-platform-final\\agentic-platform\\backend\\runner\\test_runner.py\", line 410, in _run_async\n    await page.wait_for_timeout(4000 if has_fail else 1500)\n  File \"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\playwright\\async_api\\_generated.py\", line 11153, in wait_for_timeout\n    await self._impl_obj.wait_for_timeout(timeout=timeout)\n  File \"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\playwright\\_impl\\_page.py\", line 1023, in wait_for_timeout\n    await self._main_frame.wait_for_timeout(timeout)\n  File \"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\playwright\\_impl\\_frame.py\", line 756, in wait_for_timeout\n    await self._channel.send(\"waitForTimeout\", locals_to_params(locals()))\n  File \"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\playwright\\_impl\\_connection.py\", line 59, in send\n    return await self._connection.wrap_api_call(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\playwright\\_impl\\_connection.py\", line 514, in wrap_api_call\n    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None\nplaywright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed\n",
+  "started_at": "2026-03-17T14:26:13.640069",
+  "finished_at": "2026-03-17T14:26:41.894860",
+  "duration_ms": 1686
+}

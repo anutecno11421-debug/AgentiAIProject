@@ -1,0 +1,42 @@
+{
+  "test_id": "test_60354cdc",
+  "title": "Tutorialspoint Selenium Page Test",
+  "url": "https://www.tutorialspoint.com/selenium/index.htm",
+  "prompt": "Navigate to URL\nclick on the selenium-Installation and click on the Quiz button",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-17T14:35:32.820993",
+  "total_steps": 3,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "Tutorialspoint homepage",
+      "value": "https://www.tutorialspoint.com/selenium/index.htm",
+      "gherkin": "Given I am on the Tutorialspoint homepage",
+      "locator_element": "tutorialspoint_homepage"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "click",
+      "target": "Selenium-Installation link",
+      "value": "",
+      "gherkin": "When I click on the Selenium-Installation link",
+      "locator_element": "selenium-installation_link"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "click",
+      "target": "Quiz button",
+      "value": "",
+      "gherkin": "Then I click on the Quiz button",
+      "locator_element": "quiz_button"
+    }
+  ],
+  "clarifications": [
+    "Is the Quiz button a clickable element or just a link?"
+  ]
+}

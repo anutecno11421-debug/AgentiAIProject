@@ -1,0 +1,62 @@
+{
+  "run_id": "5bc94ff4-a1ca-4542-9cc9-4353bdc52f08",
+  "test_id": "test_ba9726e8",
+  "title": "Login to CRUD Expert App",
+  "url": "https://app.crudexpert.com/login",
+  "status": "passed",
+  "steps_total": 5,
+  "steps_passed": 5,
+  "steps_failed": 0,
+  "locators_healed": 0,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login page",
+      "value": "https://app.crudexpert.com/login",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1765
+    },
+    {
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala@dragonflytest.com",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 3562
+    },
+    {
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Testing@12345",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2109
+    },
+    {
+      "step_id": "step_4",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 827
+    },
+    {
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "login success message or dashboard",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 219
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-13T12:07:16.781657",
+  "finished_at": "2026-03-13T12:07:38.409175",
+  "duration_ms": 8482
+}

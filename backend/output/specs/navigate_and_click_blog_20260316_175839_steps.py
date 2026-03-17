@@ -1,0 +1,34 @@
+import pytest
+from pytest_bdd import given, when, then, parsers
+from playwright.sync_api import Page, expect
+
+
+# Step Definitions for: Navigate and Click Blog
+# URL: https://rameshsoft.com
+# Auto-generated — 2026-03-16 17:58
+
+
+@pytest.fixture
+def browser_page(playwright):
+    browser = playwright.chromium.launch(headless=False)
+    page = browser.new_page()
+    page.goto("https://rameshsoft.com")
+    yield page
+    browser.close()
+
+
+@given(parsers.parse("I am on the Rameshsoft homepage"))
+def i_am_on_the_rameshsoft_homepage(browser_page):
+    browser_page.goto("https://rameshsoft.com")
+
+
+@when(parsers.parse("I click on the blog link"))
+def i_click_on_the_blog_link(browser_page):
+    browser_page.get_by_role("button", name="Blog link").click()
+    # Alternatively: browser_page.get_by_text("Blog link").click()
+
+
+@then(parsers.parse("I should see the blog page"))
+def i_should_see_the_blog_page(browser_page):
+    expect(browser_page.get_by_text("Blog page title")).to_be_visible()
+

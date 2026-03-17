@@ -1,0 +1,71 @@
+{
+  "test_id": "test_4405d6f5",
+  "title": "Login Test Case",
+  "url": "https://qa.trustonic-alps.com/login",
+  "prompt": "navigate to the login url\n\napplication type: web\n\nusername locator: id=username\npassword locator: id=password\nlogin button locator: id=loginBtn\ndashboard locator: id=dashboard\nerror message locator: id=errorMsg\n\nusername: anitha.amala\npassword: Trustonic@$20\n\nexpected result: user should be redirected to dashboard page\nerror message: Invalid username or password",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-13T10:26:45.452908",
+  "total_steps": 6,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login url",
+      "value": "https://qa.trustonic-alps.com/login",
+      "gherkin": "Given I navigate to the login url",
+      "locator_element": "login_url"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala",
+      "gherkin": "When I enter username 'anitha.amala'",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Trustonic@$20",
+      "gherkin": "And I enter password 'Trustonic@$20'",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "gherkin": "And I click the login button",
+      "locator_element": "login_button"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "dashboard page",
+      "value": "visible",
+      "gherkin": "Then I should be redirected to the dashboard page",
+      "locator_element": "dashboard_page"
+    },
+    {
+      "step_number": 6,
+      "step_id": "step_6",
+      "action": "assert",
+      "target": "error message",
+      "value": "Invalid username or password",
+      "gherkin": "But if the credentials are invalid, I should see an error message 'Invalid username or password'",
+      "locator_element": "error_message"
+    }
+  ],
+  "clarifications": [
+    "What is the expected behavior when the user enters valid credentials?",
+    "Are there any specific error messages for invalid username and password separately?",
+    "Is the application type 'web' relevant to the test case, or is it just additional information?"
+  ]
+}

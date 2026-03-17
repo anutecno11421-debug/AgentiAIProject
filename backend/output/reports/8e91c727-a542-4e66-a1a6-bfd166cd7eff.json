@@ -1,0 +1,77 @@
+{
+  "run_id": "8e91c727-a542-4e66-a1a6-bfd166cd7eff",
+  "test_id": "test_ce701745",
+  "title": "Login to Dashboard Test Case",
+  "url": "https://app.crudexpert.com/login",
+  "status": "passed",
+  "steps_total": 5,
+  "steps_passed": 5,
+  "steps_failed": 0,
+  "locators_healed": 1,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "login page",
+      "value": "https://app.crudexpert.com/login",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 1344,
+      "locator_used": "https://app.crudexpert.com/login",
+      "strategy_used": "url",
+      "healed": false
+    },
+    {
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala@dragonflytest.com",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 3452,
+      "locator_used": "input[type=\"email\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Testing@12345",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2077,
+      "locator_used": "input[type=\"password\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_4",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 577,
+      "locator_used": "button[type=\"submit\"]",
+      "strategy_used": "smart",
+      "healed": false
+    },
+    {
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "dashboard page",
+      "value": "",
+      "status": "passed",
+      "error": null,
+      "duration_ms": 2875,
+      "locator_used": "css=#root",
+      "strategy_used": "smart",
+      "healed": true
+    }
+  ],
+  "error": null,
+  "started_at": "2026-03-17T10:00:36.664298",
+  "finished_at": "2026-03-17T10:00:57.445680",
+  "duration_ms": 10325
+}

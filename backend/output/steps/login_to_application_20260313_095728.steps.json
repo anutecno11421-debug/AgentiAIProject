@@ -1,0 +1,63 @@
+{
+  "test_id": "test_47903e8a",
+  "title": "Login to Application",
+  "url": "https://qa.trustonic-alps.com/login",
+  "prompt": "navigate to the URL and log in to the application\nuser name: anitha.amala\npassword: Trustonic@$20",
+  "test_type": "bdd",
+  "app_type": "unknown",
+  "generated": "2026-03-13T09:57:28.786351",
+  "total_steps": 5,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "step_1",
+      "action": "navigate",
+      "target": "URL",
+      "value": "https://qa.trustonic-alps.com/login",
+      "gherkin": "Given I navigate to https://qa.trustonic-alps.com/login",
+      "locator_element": "url"
+    },
+    {
+      "step_number": 2,
+      "step_id": "step_2",
+      "action": "type",
+      "target": "username input field",
+      "value": "anitha.amala",
+      "gherkin": "When I enter anitha.amala into the username field",
+      "locator_element": "username_input_field"
+    },
+    {
+      "step_number": 3,
+      "step_id": "step_3",
+      "action": "type",
+      "target": "password input field",
+      "value": "Trustonic@$20",
+      "gherkin": "And I enter Trustonic@$20 into the password field",
+      "locator_element": "password_input_field"
+    },
+    {
+      "step_number": 4,
+      "step_id": "step_4",
+      "action": "click",
+      "target": "login button",
+      "value": "",
+      "gherkin": "And I click the login button",
+      "locator_element": "login_button"
+    },
+    {
+      "step_number": 5,
+      "step_id": "step_5",
+      "action": "assert",
+      "target": "login success message or dashboard",
+      "value": "",
+      "gherkin": "Then I should see a successful login message or be redirected to the dashboard",
+      "locator_element": "login_success_message_or_dashboard"
+    }
+  ],
+  "clarifications": [
+    "What is the expected outcome after a successful login?",
+    "Are there any specific error messages or scenarios to be tested for invalid credentials?",
+    "Is the application using a specific type of authentication (e.g., OAuth, basic auth)?",
+    "Are there any specific buttons or links to click after entering credentials?"
+  ]
+}
